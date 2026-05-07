@@ -1,0 +1,1 @@
+Ans: Generics always give you flexibility to use different data types. That's why we can make reusable components by using them.
